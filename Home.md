@@ -17,7 +17,7 @@ Upcoming features:
 \
 -Routine\
 --Export current routine as text string\
---Import current routine as text string\
+--Import current routine as text string
 
 
 
